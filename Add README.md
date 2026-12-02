@@ -2,7 +2,7 @@
 
 Kullanıcının doğum tarihi, saati ve konum bilgilerini kullanarak astronomik gezegen konumlarını hesaplayan ve görsel natel doğum haritası oluşturan Python tabanlı web uygulamasıdır.
 
-**Canlı Demo:** [dogum-haritasi-app.onrender.com](https://dogum-haritasi-app.onrender.com)
+**Canlı API & Swagger Docs::** [dogum-haritasi-app.onrender.com/docs](https://dogum-haritasi-app.onrender.com/docs)
 
 ## KULLANILAN TEKNOLOJİLER
 - **Python 3.10+**
