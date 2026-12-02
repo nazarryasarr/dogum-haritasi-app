@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Databases & Logs
+*.sqlite3
+*.db
+*.log
