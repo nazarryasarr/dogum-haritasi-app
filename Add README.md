@@ -59,10 +59,9 @@ Projeyi bilgisayarınızda çalıştırmadan önce aşağıdaki araçların kuru
   pip install -r requirements.txt
 
 ### Build and Test
-1. Uygulamayı sunucunuzda başlatın
+ Uygulamayı sunucunuzda başlatın
   streamlit run main.py
 !!Eğer proje FastAPI üzerinden çalıştırılıyorsa (uvicorn main:app --reload )komutunu kullanın.
-2. Tarayıcınızda açılan yerel adres üzerinden (http://localhost:8501 veya http://127.0.0.1:8000) örnek doğum tarihi ve konum bilgileri girerek harita üretimini test edin.
 
 ### Contributors
 Nazar Yaşar (@nazarryasarr)
