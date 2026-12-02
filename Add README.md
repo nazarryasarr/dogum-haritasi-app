@@ -46,7 +46,7 @@ Projeyi bilgisayarınızda çalıştırmadan önce aşağıdaki araçların kuru
 ```bash
   git clone [https://github.com/nazarryasarr/dogum-haritasi-app.git](https://github.com/nazarryasarr/dogum-haritasi-app.git)
    cd dogum-haritasi-app
-'''
+```
 2. Sanal ortam (venv) oluşturun ve aktif edin
   # Windows
   python -m venv venv
