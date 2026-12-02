@@ -22,14 +22,14 @@ Kullanıcının doğum tarihi, saati ve konum bilgilerini kullanarak astronomik 
 -----
 
 ## Proje Klasör Yapısı (Project Structure)
-'''text
+```text
 dogum-haritasi-app/
 |__main.py            #Uygulamanın ana giriş noktası ve arayüz katmanı
 |__script.py          #Astrolojik hesaplama ve harita çizim fonksiyonları
 |__requirements.txt   #Gerekli Python kütüphaneleri
 |__.gitignore         #Git tarafından hariç tutulan dosya kuralları
 |__README.md          #Proje dokümantasyonu
-
+```
 -----
 
 ## Ön Gereksinimler (Prerequisites)
