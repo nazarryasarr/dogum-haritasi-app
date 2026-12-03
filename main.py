@@ -8,6 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, field_validator
 from geopy.geocoders import Nominatim
 
+
 app= FastAPI(
     title= "Astroloji Doğum Haritası API",
     description= "Kullanıcı doğum bilgilerini alarak gezegen konumlarını, yükseleni ve burç analizlerini hesaplayan servis",
@@ -133,38 +134,15 @@ def deg_to_zodiac(degrees: float):
     return ZODIAC_SIGNS[sign_idx], round(sign_deg,2)
 
 class BirthChartRequest(BaseModel):
-    birth_date: str = Field(..., description="Doğum tarihi", examples=["15.05.2000"])
-    birth_time: str = Field("12:00:00", description="Doğum saati", examples=["14:30:00"])
-    city: Optional[str] = Field(None, examples=["Mersin, Türkiye"])
-    latitude: Optional[float] = Field(None, examples=[36.8])
-    longitude: Optional[float] = Field(None, examples=[34.63])
+    name: str = Field(..., examples=["Nazar"])
+    year: int = Field(..., examples=[2005])
+    month: int = Field(..., examples=[7])
+    day: int = Field(..., examples=[25])
+    hour: int = Field(..., examples=[11])
+    minute: int = Field(..., examples=[0])
+    city: str = Field(..., examples=["Mersin"])
 
-    @field_validator("birth_date")
-    @classmethod
-    def validate_and_parse_birth_date(cls, v: str)-> str:
-        formats= ["%d.%m.%Y", "%d/%m/%Y", "%d-%m-%Y", "%Y-%m-%d"]
-        parsed_date= None
 
-        for fmt in formats:
-            try:
-                parsed_date= datetime.strptime(v.strip(), fmt).date()
-                break
-            except ValueError:
-                continue
-
-        if not parsed_date:
-            raise ValueError(
-                "Geçersiz tarih formatı! Lütfen 'GG.AA.YYYY' şeklinde geçerli bir gün, ay, yıl girin."
-
-            )
-        min_date= date(1900,1,1)
-        max_date= date.today()
-
-        if parsed_date<min_date or parsed_date>max_date:
-            raise ValueError(
-                f"Tarih 1900 ile günümüz ({max_date.strftime('%d.%m.%Y')}) arasında olmalıdır!"
-            )
-        return parsed_date.strftime("%d.%m.%Y")
 @app.get("/")
 def health_check():
     return{
