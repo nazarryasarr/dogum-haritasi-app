@@ -133,17 +133,11 @@ def deg_to_zodiac(degrees: float):
     return ZODIAC_SIGNS[sign_idx], round(sign_deg,2)
 
 class BirthChartRequest(BaseModel):
-    birth_date: str= Field(
-        ...,
-        description= "Doğum tarihi (Gün.Ay.Yıl ÖRN:15.05.2000)",
-        examples="15.05.2000",
-
-    )
-
-    birth_time: time = Field(default= time(12,0), examples="14:30:00")
-    city: Optional[str]= Field(default=None, examples="Mersin.Türkiye")
-    latitude: Optional[float]= Field(default=None, examples=36.80)
-    longitude: Optional[float]= Field(default=None, examples=34.63)
+    birth_date: str = Field(..., description="Doğum tarihi", examples=["15.05.2000"])
+    birth_time: str = Field("12:00:00", description="Doğum saati", examples=["14:30:00"])
+    city: Optional[str] = Field(None, examples=["Mersin, Türkiye"])
+    latitude: Optional[float] = Field(None, examples=[36.8])
+    longitude: Optional[float] = Field(None, examples=[34.63])
 
     @field_validator("birth_date")
     @classmethod
