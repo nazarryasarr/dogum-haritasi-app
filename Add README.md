@@ -43,10 +43,10 @@ Projeyi bilgisayarınızda çalıştırmadan önce aşağıdaki araçların kuru
 ## Başlangıç / Kurulum Adımları (Getting Started)
 ### Local Development
 1. Depoyu bilgisayarınıza klonlayın
-```bash
-  git clone [https://github.com/nazarryasarr/dogum-haritasi-app.git](https://github.com/nazarryasarr/dogum-haritasi-app.git)
-   cd dogum-haritasi-app
-```
+
+ git clone https://github.com/nazarryasarr/dogum-haritasi-app.git
+cd dogum-haritasi-app
+
 2. Sanal ortam (venv) oluşturun ve aktif edin
   # Windows
   python -m venv venv
