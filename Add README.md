@@ -62,7 +62,7 @@ Projeyi bilgisayarınızda çalıştırmadan önce aşağıdaki araçların kuru
 ### Build and Test
  Uygulamayı sunucunuzda başlatın
   streamlit run main.py
-!!Eğer proje FastAPI üzerinden çalıştırılıyorsa (uvicorn main:app --reload )komutunu kullanın.
+!!Eğer proje FastAPI üzerinden çalıştırılıyorsa (uvicorn app.main:app --reload)komutunu kullanın.
 
 ### Contributors
 Nazar Yaşar (@nazarryasarr)
