@@ -1,6 +1,16 @@
 ZODIAC_SIGNS = [
-    "Koç", "Boğa", "İkizler", "Yengeç", "Aslan", "Başak",
-    "Terazi", "Akrep", "Yay", "Oğlak", "Kova", "Balık"
+    "Koç",
+    "Boğa",
+    "İkizler",
+    "Yengeç",
+    "Aslan",
+    "Başak",
+    "Terazi",
+    "Akrep",
+    "Yay",
+    "Oğlak",
+    "Kova",
+    "Balık",
 ]
 
 DETAILED_INTERPRETATIONS = {

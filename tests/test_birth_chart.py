@@ -1,4 +1,5 @@
 from fastapi.testclient import TestClient
+
 from app.main import app
 
 client = TestClient(app)
@@ -20,7 +21,7 @@ def test_calculate_birth_chart():
         "minute": 0,
         "city": "Mersin",
         "latitude": 36.8121,
-        "longitude": 34.6415
+        "longitude": 34.6415,
     }
     response = client.post("/api/birth-chart", json=payload)
     assert response.status_code == 200

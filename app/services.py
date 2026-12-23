@@ -22,8 +22,7 @@ class BirthChartService:
             parsed_birth_time = time(payload.hour, payload.minute)
         except ValueError:
             raise HTTPException(
-                status_code=400,
-                detail="Geçersiz tarih veya saat değeri girdiniz."
+                status_code=400, detail="Geçersiz tarih veya saat değeri girdiniz."
             )
 
         lat = payload.latitude

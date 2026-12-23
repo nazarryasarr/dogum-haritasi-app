@@ -24,5 +24,5 @@ app.include_router(birth_chart_router)
 def health_check():
     return {
         "status": "online",
-        "message": "Astroloji Doğum Haritası API servisi aktif."
+        "message": "Astroloji Doğum Haritası API servisi aktif.",
     }
