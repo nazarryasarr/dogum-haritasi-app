@@ -174,9 +174,9 @@ def draw_chart_wheel(planets_data, asc_deg_total):
         planet_positions.append((rad, r, deg))
 
 
-        name= p["Gezegen"]
+        
         label=planet_symbols.get(p["Gezegen"],p["Gezegen"][:3])
-        deg_label = p.get("Derece", p.get("Derece", ""))
+        
 
 
         ax.scatter(rad,r, color= '#FFD700', s=35, zorder=5)
