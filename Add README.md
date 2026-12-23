@@ -41,30 +41,55 @@ Projeyi bilgisayarınızda çalıştırmadan önce aşağıdaki araçların kuru
 -----
 
 ## Başlangıç / Kurulum Adımları (Getting Started)
+
 ### Local Development
+
 1. Depoyu bilgisayarınıza klonlayın:
-   ```bash
-   git clone https://github.com/nazarryasarr/dogum-haritasi-app.git
-   cd dogum-haritasi-app
-   ```
+```bash
+git clone https://github.com/nazarryasarr/dogum-haritasi-app.git
+cd dogum-haritasi-app
+```
 
-2. Sanal ortam (venv) oluşturun ve aktif edin
-  # Windows
-  python -m venv venv
-  venv\Scripts\activate
+2. Sanal ortam (`venv`) oluşturun ve aktif edin:
+```bash
+# Windows
+python -m venv venv
+venv\Scripts\activate
 
-  # macOS / Linux
-  python3 -m venv venv
-  source venv/bin/activate
-3. Gerekli kütüphaneleri yükleyin
-  pip install -r requirements.txt
+# macOS / Linux
+python3 -m venv venv
+source venv/bin/activate
+```
+
+3. Gerekli kütüphaneleri yükleyin:
+```bash
+pip install -r requirements.txt
+```
 
 ### Build and Test
- Uygulamayı sunucunuzda başlatın
-  streamlit run main.py
-!!Eğer proje FastAPI üzerinden çalıştırılıyorsa (uvicorn app.main:app --reload)komutunu kullanın.
+
+Uygulamayı sunucunuzda başlatın:
+```bash
+streamlit run main.py
+```
+
+> Eğer proje FastAPI üzerinden çalıştırılıyorsa `uvicorn app.main:app --reload` komutunu kullanın.
+
+## Code Formatting & Linting
+
+Bu projede kod standartlarını korumak için **Ruff** ve **pre-commit** kullanılır. Yapılandırma ayarları `pyproject.toml` dosyasındadır.
+
+### Kurulum
+```bash
+pip install ruff pre-commit
+pre-commit install
+
+pip install ruff pre-commit
+pre-commit install
+```
 
 ### Contributors
 Nazar Yaşar (@nazarryasarr)
 Onur Arıcı (@aricionur)
+```
 
