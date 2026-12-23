@@ -114,6 +114,18 @@ pre-commit run --all-files
   }
 }
 ```
+## API Documentation
+
+API dokümantasyonuna tarayıcı üzerinden aşağıdaki bağlantılardan ulaşabilirsiniz:
+
+- **Swagger UI (Interactive Docs):** https://dogum-haritasi-app.onrender.com/docs
+- **ReDoc:** https://dogum-haritasi-app.onrender.com/redoc
+- **OpenAPI Schema:** https://dogum-haritasi-app.onrender.com/openapi.json
+
+### Local
+Uygulamayı yerelde çalıştırdıktan sonra (`uvicorn app.main:app --reload`):
+- `http://127.0.0.1:8000/docs`
+- `http://127.0.0.1:8000/redoc`
 
 ### Contributors
 - Nazar Yaşar (@nazarryasarr)
